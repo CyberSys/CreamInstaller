@@ -1,8 +1,64 @@
-### CreamInstaller: Automatic DLC Unlocker Installer & Configuration Generator
+### CreamInstaller v5.0: Automatic DLC Unlocker Installer & Configuration Generator
+---
 
-##DONATE 
+# ⚠️ Disclaimer 
+## (Read before installation and Follow Us on Github !)
 
-# Https://ubd.one/donate
+> **This software is an open-source project developed for the community and is not affiliated with any organization or institution.**  
+> It is shared purely for **educational purposes**, software development testing, and to contribute to the growth of the open-source community.
+
+---
+
+### 🛡️ Antivirus / False Positive Warning
+
+> ⚠️ **As is widely known, all software that modifies or interacts with DLL files may be flagged as a virus by antivirus programs.**
+
+VirusTotal scan results and antivirus software **may detect this project as malicious**. However:
+
+- The **entire project is open source** — no encrypted or obfuscated code is included.
+- It is intended solely for **educational and development purposes**.
+- This software is **for experienced users only**. If you are not comfortable reviewing source code yourself, **downloading and using this software is not recommended**.
+
+For further reading on antivirus false positives related to DLL-interacting tools, see:  
+📄 [Springer – *International Journal of Information Security* (2024)](https://link.springer.com/article/10.1007/s10207-024-00836-w)  
+📖 [Wikipedia – Antivirus Software](https://en.wikipedia.org/wiki/Antivirus_software)
+
+---
+
+### ⚖️ Legal Responsibility
+By using this software, you agree that:
+- **All responsibility lies with you, the user.**
+- The platform and its contributors provide this software **"as is"**, without any warranty of any kind, express or implied.  
+  This includes, but is not limited to, the warranties of **merchantability**, **fitness for a particular purpose**, or **non-infringement**.  
+
+> ⚠️ **Use it at your own risk.**
+
+---
+
+### 🎯 Intended Use
+The primary purpose of this project is to:
+- Educate the community by sharing open-source code.
+- Facilitate learning and encourage innovation through open collaboration.
+
+❌ **This software is not intended for production use.**  
+We strongly recommend purchasing and using professionally licensed software for your needs.
+
+---
+
+### 🙌 Support the Community
+If you would like to support the community and this project, consider making a donation:  
+[![Donate](https://img.shields.io/badge/Donate-Click%20Here-orange?style=for-the-badge&logo=paypal)](https://ubd.one/donate)
+
+---
+
+### 🚨 Report Abuse
+If you encounter any abuse or misuse of this software, please report it to:  
+📧 **[abuse@ubden.com](mailto:abuse@ubden.com)**
+
+---
+
+> Thank you for being a part of the open-source community! 🌟
+
 
 ###### The program utilizes the latest versions of [Koaloader](https://github.com/acidicoala/Koaloader), [SmokeAPI](https://github.com/acidicoala/SmokeAPI), [ScreamAPI](https://github.com/acidicoala/ScreamAPI), [Uplay R1 Unlocker](https://github.com/acidicoala/UplayR1Unlocker) and [Uplay R2 Unlocker](https://github.com/acidicoala/UplayR2Unlocker), all by the wonderful [acidicoala](https://github.com/acidicoala), and all downloaded from the posts above and embedded into the program itself; no further downloads necessary on your part!
 ---
@@ -29,10 +85,18 @@ games and DLCs the user selects; however, through the use of **right-click conte
 
 ---
 #### Installation:
-1. Click [here]([https://github.com/pointfeev/CreamInstaller/releases/latest/download/CreamInstaller.zip](https://github.com/ubden/CreamApi/releases)) to download the latest release from [GitHub]([https://github.com/pointfeev/CreamInstaller](https://github.com/ubden/CreamApi/releases)).
-2. Extract the executable to anywhere on your computer you want. *It's completely self-contained.*
+1. Download the latest release from [GitHub Releases](https://github.com/ubden-community/CreamApi-CreamInstaller/releases/latest).
+2. Extract `CreamInstaller.exe` to anywhere on your computer. *It's completely self-contained.*
 
-If the program doesn't seem to launch, try downloading and installing [.NET 7 Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-7.0.2-windows-x64-installer).
+If the program doesn't launch, install the [.NET 9 Desktop Runtime (x64)](https://dotnet.microsoft.com/en-us/download/dotnet/9.0).
+
+---
+#### Building from Source:
+To build the project from source code, you need:
+1. [.NET 9 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/9.0) or later (SDK 10.x is also supported)
+2. Visual Studio 2022 (or later) with .NET desktop development workload, or Visual Studio Code with C# extension
+
+**Note:** The application targets .NET 9. The `global.json` file uses `rollForward: latestMajor` for maximum SDK compatibility.
 
 ---
 #### **NOTE:** This program does not automatically download nor install actual DLC files for you. As the title of the program says, it's only a DLC Unlocker installer. Should the game you wish to unlock DLC for not already come with the DLCs installed (very many do not), you have to find, download, and install those yourself. Preferably, you should be referring to the proper cs.rin.ru post for the game(s) you're tinkering with; you'll usually find any answer to your problems there.
@@ -51,6 +115,12 @@ If the program doesn't seem to launch, try downloading and installing [.NET 7 Ru
 
 ---
 ##### Bugs/Crashes/Issues:
-For reliable and quick assistance, all bugs, crashes and other issues should be referred to the [GitHub Issues]([https://github.com/](https://github.com/ubden/CreamApi/issues)) page!
+For reliable and quick assistance, all bugs, crashes and other issues should be referred to the [GitHub Issues](https://github.com/ubden-community/CreamApi-CreamInstaller/issues) page!
+
+> ⚠️ **No official support is provided.** For community help visit:
+> - [GitHub Discussions](https://github.com/ubden/CreamApi-CreamInstaller/discussions)
+> - [ubden Forum](https://forum.ubden.com.tr/konu/creaminstaller-auto-dlc-unlocker-installer-config-gen.1602/)
 
 ---
+
+
