@@ -423,7 +423,8 @@ internal static class Resources
                 "C7E41F569FC6A347D67D2BFB2BD10F25", // SmokeAPI v1.0.2
                 "F9E7D5B248B86D1C2F2F2905A9F37755", // SmokeAPI v1.0.3
                 "FD9032CCF73E3A4D7E187F35388BD569", // SmokeAPI v2.0.0-rc01
-				"E833ACE855245D5939EE36FF25D8B4A4" // SmokeAPI v4.0.0 
+				"E833ACE855245D5939EE36FF25D8B4A4", // SmokeAPI v4.0.0
+				"2B2413E3CCDA93C3821711D089129D34" // SmokeAPI v4.1.3
             }
         },
         {
@@ -435,7 +436,8 @@ internal static class Resources
                 "49122A2E2E51CBB0AE5E1D59B280E4CD", // SmokeAPI v1.0.2
                 "13F3E9476116F7670E21365A400357AC", // SmokeAPI v1.0.3
                 "151D09637E54A6DF281EAC5A9C484616", // SmokeAPI v2.0.0-rc01
-				"22DD39B16D3C10FDB044FDCB1BAE63B8" // SmokeAPI v4.0.0 
+				"22DD39B16D3C10FDB044FDCB1BAE63B8", // SmokeAPI v4.0.0 
+				"B87E96F9A52D98A957B252CDAB61CBE8" // SmokeAPI v4.1.3
             }
         },
         {
